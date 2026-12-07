@@ -1,5 +1,9 @@
 # shard-zip
 
+> **Moved (2026-12-07):** install the scoped successor `@slidphi/shard-zip`.
+> This unscoped package/repo is kept for lineage; registry deprecation of the
+> unscoped name is pending owner OTP auth.
+
 **GNU GPLv3** · pure-JS adaptive compressor (Fibonacci self-sync + Blackjack V2 variants).
 
 ## Install
