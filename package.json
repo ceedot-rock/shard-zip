@@ -1,7 +1,7 @@
 {
   "name": "shard-zip",
   "version": "0.4.1",
-  "description": "Omnipresent pure-JS compressor — Fibonacci self-sync + Blackjack V2 adaptive variants, K-division, raw fallback. CLI. Open source.",
+  "description": "Omnipresent pure-JS compressor \u2014 Fibonacci self-sync + Blackjack V2 adaptive variants, K-division, raw fallback. CLI. Open source.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
@@ -9,7 +9,7 @@
   },
   "scripts": {
     "build": "tsc",
-    "test": "node -e \"import('./dist/index.js').then(()=>console.log('ok'))\""
+    "test": "node --test test/roundtrip.test.mjs"
   },
   "keywords": [
     "compression",
