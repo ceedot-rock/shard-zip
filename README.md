@@ -9,7 +9,7 @@
 ## Install
 
 ```bash
-npm install shard-zip
+npm install @slidphi/shard-zip
 ```
 
 ## License & credit
